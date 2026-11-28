@@ -10,6 +10,7 @@
 
 | Repository | Description |
 |---|---|
+| [`create-satisla-storefront`](https://github.com/Satisla/create-satisla-storefront) | CLI scaffolder (`npx create-satisla-storefront`) for spinning up a Next.js App Router headless storefront connected to any Satisla store. |
 | [`turkey-locations-json`](https://github.com/Satisla/turkey-locations-json) | Zero-dependency offline dataset & TypeScript helpers for all 81 Turkish provinces, 973 districts, and 31,947 neighborhoods (419 KB). |
 | [`satisla-sdk`](https://github.com/Satisla/satisla-sdk) | Official zero-dependency TypeScript/Node.js SDK for the Satisla Public REST API (`/api/v1`) and webhook verification. |
 | [`satisla-mcp`](https://github.com/Satisla/satisla-mcp) | Official Model Context Protocol (MCP) server connecting AI agents (Claude, Cursor, Antigravity) to live Satisla storefronts. |
